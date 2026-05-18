@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Corazón Artesano</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="fondo-contacto">
+    <header>
+        <div class="marca">
+            <span class="logo">CA</span>
+            <h1>Corazón Artesano</h1>
+        </div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="capacitaciones.html">Capacitaciones</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a class="activo" href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="encabezado-pagina">
+            <h2>Contáctanos</h2>
+            <p>
+                ¿Eres artesano y quieres unirte a nuestra plataforma? ¿Tienes preguntas sobre
+                nuestros productos o capacitaciones? Estamos aquí para ayudarte.
+            </p>
+        </section>
+
+        <section class="seccion dos-columnas">
+            <div>
+                <h2>Envíanos un Mensaje</h2>
+
+                <form id="formulario-contacto">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" name="correo" required>
+
+                    <label for="telefono">Teléfono</label>
+                    <input type="text" id="telefono" name="telefono">
+
+                    <label for="tipo">Eres</label>
+                    <select id="tipo" name="tipo">
+                        <option>Comprador</option>
+                        <option>Artesano</option>
+                        <option>Otro</option>
+                    </select>
+
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                    <button type="submit">Enviar Mensaje</button>
+                </form>
+            </div>
+
+            <div class="contacto-info">
+                <h2>Información de Contacto</h2>
+
+                <h3>Ubicación</h3>
+                <p>Sincelejo, Sucre<br>Colombia</p>
+
+                <h3>Correo Electrónico</h3>
+                <p>info@corazonartesano.com</p>
+                <p>ventas@corazonartesano.com</p>
+
+                <h3>Teléfono</h3>
+                <p>+57 300 123 4567</p>
+                <p>+57 315 987 6543</p>
+
+                <h3>Horario de Atención</h3>
+                <p>Lunes - Viernes: 8:00 AM - 6:00 PM</p>
+                <p>Sábados: 9:00 AM - 2:00 PM</p>
+                <p>Domingos: Cerrado</p>
+            </div>
+        </section>
+
+        <section class="seccion dos-columnas">
+            <img src="https://images.unsplash.com/photo-1763824371988-8c8eb3d13eff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxhcnRpc2FuJTIwd29ya3Nob3AlMjBwb3R0ZXJ5JTIwaGFuZG1hZGV8ZW58MXx8fHwxNzc1ODYzNTgyfDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Taller artesanal">
+            <div>
+                <h2>¿Eres Artesano?</h2>
+                <p>
+                    Si eres artesano y quieres formar parte de nuestra plataforma, contáctanos.
+                    Te ayudaremos a digitalizar tu negocio y llegar a más clientes.
+                </p>
+                <a class="boton" href="#">Registrarme como Artesano</a>
+                <a class="boton secundario" href="#">Ver Requisitos</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Corazón Artesano</strong></p>
+        <p>Conectando artesanos de Sincelejo, Sucre con el mundo digital.</p>
+        <p>Sincelejo, Sucre - Colombia</p>
+        <p>© 2026 Corazón Artesano. Todos los derechos reservados.</p>
+    </footer>
+
+    <button id="btn-subir" class="btn-subir">Subir</button>
+    <script src="js/script.js"></script>
+</body>
+</html>
